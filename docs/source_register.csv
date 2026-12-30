@@ -1,0 +1,4 @@
+file_name,publisher,url,download_date,period,filters,notes
+vahan_state_fuel_2025_downloaded_2026-12-26.xlsx,MoRTH VAHAN,https://vahan.parivahan.gov.in/vahan4dashboard/,2026-12-26,Calendar year 2025,"Y=State; X=Fuel","All states and UTs; used for reconciliation"
+vahan_*_class_fuel_2025_downloaded_2026-12-26.xlsx,MoRTH VAHAN,https://vahan.parivahan.gov.in/vahan4dashboard/,2026-12-26,Calendar year 2025,"One state per file; Y=Vehicle Class; X=Fuel","10 files"
+bee_pcs_list_2025-10-26_downloaded_2026-12-26.pdf,Bureau of Energy Efficiency,http://beeindia.gov.in/WriteReadData/RTF1984/EV_PCS_Data_29277.pdf,2026-12-26,Snapshot up to 2025-10-26,None,"Public charging station list"
